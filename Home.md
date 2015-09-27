@@ -16,11 +16,11 @@ Our project's scope is to revamp this MAGE foundation that students build their 
 
 ## Major Project Components
 
-### Server
+### [Server](https://github.com/Jacob-Dixon/MAGE2/wiki/Server)
 
-### PIU (Player Interface Unit)
+### PIU [Player Interface Unit](https://github.com/Jacob-Dixon/MAGE2/wiki/PIU)
 
-### Reference & Test Weapon
+### [Reference & Test Weapon](https://github.com/Jacob-Dixon/MAGE2/wiki/Reference-Weapon)
 
 
 
