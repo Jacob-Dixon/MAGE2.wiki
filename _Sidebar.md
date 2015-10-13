@@ -1,4 +1,4 @@
-###[Home](https://github.com/Jacob-Dixon/MysticWhip/wiki)
+###[Home](https://github.com/Jacob-Dixon/MAGE2/wiki)
 
 * [MAGE 2 Protocols](https://github.com/Jacob-Dixon/MAGE2/wiki/Protocols)
 * [Server](https://github.com/Jacob-Dixon/MAGE2/wiki/Server)
