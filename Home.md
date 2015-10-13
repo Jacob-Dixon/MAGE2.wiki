@@ -23,5 +23,10 @@ Our project's scope is to revamp this MAGE foundation that students build their 
 
 ### [Reference & Test Weapon](https://github.com/Jacob-Dixon/MAGE2/wiki/Reference-Weapon)
 
+***
+
+###Project Block Diagram
+![](https://github.com/Jacob-Dixon/MAGE2/blob/master/WikiResources/Photos/MAGE2BD.png)
+
 
 
