@@ -1,4 +1,4 @@
-Welcome to the MAGE2 wiki. This is a Electrical Engineering Capstone design project at Oklahoma State Unviersity.
+Welcome to the MAGE2 wiki. This is a Electrical Engineering Capstone design project at Oklahoma State University.
 
 ![alt text](https://github.com/Jacob-Dixon/MAGE2/blob/master/WikiResources/Photos/TeamLogo.png)
 
@@ -11,9 +11,10 @@ Our project's scope is to revamp this MAGE foundation that students build their 
 * Total Wireless communication
 * Less hardware components
 * Simplified server interface
-* Intuitve/Simple Player Interface Unit (PIU)
+* Intuitive/Simple Player Interface Unit (PIU)
 * Expanded game rules to allow for a richer gameplay experience.
 
+[Protocols](https://github.com/Jacob-Dixon/MAGE2/wiki/Protocols) are a large part of the MAGE 2 system. The student's created weapons must follow these protocols in to be able to communicate effectively with the rest of the MAGE 2 system. This gives the students experience with abiding by standards to prepare them for working in an environment where industry standards must be upheld.
 ## Major Project Components
 
 ### [Server](https://github.com/Jacob-Dixon/MAGE2/wiki/Server)
