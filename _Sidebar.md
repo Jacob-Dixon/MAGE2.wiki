@@ -8,6 +8,6 @@
 ***
  
 #####Related Projects
-* mageboot
-* mageload
-* Micro-controller Certification
+* [mageboot](https://github.com/Jacob-Dixon/MAGE2/wiki/mageboot)
+* [mageload](https://github.com/Jacob-Dixon/MAGE2/wiki/mageload)
+* [Micro-controller Certification](https://github.com/Jacob-Dixon/MAGE2/wiki/Microcontroller_Cert)
