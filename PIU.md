@@ -9,4 +9,6 @@ The PIU provides the following functions:
 * Provides haptic feedback with rumble motors when a player receives a damage IR packet from another player.
 * Battery powered and has a reasonable battery life of at least two hours.
 
+Check out the PCB pictures and pinouts [here](https://github.com/Jacob-Dixon/MAGE2/wiki/PCBPinouts).
+
 ### [MAGE 2 PIU Source Repository](https://github.com/cjvaughter/MAGE2_PIU)
