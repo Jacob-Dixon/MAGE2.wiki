@@ -13,4 +13,6 @@ Check out the PCB pinouts and pictures [here](https://github.com/Jacob-Dixon/MAG
 
 Details on the PIU PCB's can be found [here](https://github.com/Jacob-Dixon/MAGE2/wiki/PIU_PCBs).
 
+Details on the PIU Enclosures can be found [here](https://github.com/Jacob-Dixon/MAGE2/wiki/PIUEnclosure).
+
 ### [MAGE 2 PIU Source Repository](https://github.com/cjvaughter/MAGE2_PIU)
