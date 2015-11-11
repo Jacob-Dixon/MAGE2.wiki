@@ -8,6 +8,6 @@
 ***
  
 #####Related Projects
-* [mageboot](https://github.com/Jacob-Dixon/MAGE2/wiki/mageboot)
-* [mageload](https://github.com/Jacob-Dixon/MAGE2/wiki/mageload)
+* [mageboot](https://github.com/cjvaughter/mageboot)
+* [mageload](https://github.com/cjvaughter/mageload)
 * [Micro-controller Certification](https://github.com/Jacob-Dixon/MAGE2/wiki/Microcontroller_Cert)
