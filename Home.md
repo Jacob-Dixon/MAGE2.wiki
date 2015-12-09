@@ -21,11 +21,13 @@ _MAGE 2 PCB Family_
 ## Major Project Components
 
 ### [Server](https://github.com/Jacob-Dixon/MAGE2/wiki/Server)
-
+![](https://github.com/Jacob-Dixon/MAGE2/blob/master/WikiResources/Photos/ProductPhotos/Server.png)
+---
 ### [PIU (Player Interface Unit)](https://github.com/Jacob-Dixon/MAGE2/wiki/PIU)
-
+![](https://github.com/Jacob-Dixon/MAGE2/blob/master/WikiResources/Photos/ProductPhotos/PIU.png)
+---
 ### [Reference & Test Weapon](https://github.com/Jacob-Dixon/MAGE2/wiki/Reference-Weapon)
-
+![](https://github.com/Jacob-Dixon/MAGE2/blob/master/WikiResources/Photos/ProductPhotos/RefWeapon.png)
 ***
 
 ###Project Block Diagram
