@@ -1,0 +1,1 @@
+![Mage 2 Spells](https://github.com/Jacob-Dixon/MAGE2/blob/master/WikiResources/Mage%20spells/Spells.pdf)
